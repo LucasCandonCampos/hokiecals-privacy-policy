@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HokieCals – Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f0f13;
+      --surface: #1a1a22;
+      --border: #2a2a38;
+      --accent: #861f41; /* VT maroon */
+      --accent-light: #a83255;
+      --text: #e8e8f0;
+      --muted: #9090a8;
+      --link: #c96a88;
+      --radius: 12px;
+      --max-w: 780px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      padding: 0 1rem 4rem;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #861f41 0%, #5a1430 100%);
+      padding: 3rem 1rem 2.5rem;
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    header .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.75rem;
+    }
+
+    header .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+
+    header p.subtitle {
+      color: rgba(255,255,255,0.75);
+      font-size: 0.95rem;
+      margin-top: 0.25rem;
+    }
+
+    /* ── Main container ── */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    .meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1.25rem;
+      margin-bottom: 2rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .meta-bar span strong { color: var(--text); }
+
+    /* ── Section cards ── */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    section h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 1rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    section h2 .num {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border-radius: 6px;
+      padding: 0.15rem 0.5rem;
+      letter-spacing: 0.5px;
+    }
+
+    section h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--link);
+      margin: 1.1rem 0 0.4rem;
+    }
+
+    section p { color: var(--text); margin-bottom: 0.6rem; }
+    section p:last-child { margin-bottom: 0; }
+
+    section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    section ul li {
+      padding: 0.25rem 0 0.25rem 1.4rem;
+      position: relative;
+      color: var(--text);
+    }
+
+    section ul li::before {
+      content: "›";
+      position: absolute;
+      left: 0;
+      color: var(--accent-light);
+      font-weight: 700;
+    }
+
+    strong { color: #fff; }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: rgba(134, 31, 65, 0.15);
+      border: 1px solid rgba(134, 31, 65, 0.4);
+      border-radius: 8px;
+      padding: 0.85rem 1.1rem;
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+      color: #e8c8d0;
+    }
+
+    /* ── Contact card ── */
+    .contact-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(134, 31, 65, 0.2);
+      border: 1px solid rgba(134, 31, 65, 0.5);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    /* ── Footer ── */
+    footer {
+      max-width: var(--max-w);
+      margin: 2rem auto 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 1.25rem 1.1rem; }
+      header h1 { font-size: 1.5rem; }
+      .meta-bar { flex-direction: column; gap: 0.4rem; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">🍽️</div>
+  </div>
+  <h1>HokieCals</h1>
+  <p class="subtitle">Privacy Policy</p>
+</header>
+
+<main>
+
+  <div class="meta-bar">
+    <span><strong>Last updated:</strong> March 2, 2026</span>
+    <span>Questions? <a href="mailto:hokiecals@gmail.com">hokiecals@gmail.com</a></span>
+  </div>
+
+  <!-- 1. Introduction -->
+  <section>
+    <h2><span class="num">01</span> Introduction</h2>
+    <p>HokieCals ("the App") is a nutrition and dining tracking application designed primarily for Virginia Tech students to log meals, track calories and macros, and monitor progress toward their health goals.</p>
+    <p>This Privacy Policy explains how the App collects, uses, and protects your information. By using HokieCals, you agree to the collection and use of information in accordance with this policy.</p>
+  </section>
+
+  <!-- 2. Information We Collect -->
+  <section>
+    <h2><span class="num">02</span> Information We Collect</h2>
+
+    <h3>Account Information</h3>
+    <ul>
+      <li>Email address</li>
+      <li>Password (stored securely using Supabase authentication)</li>
+    </ul>
+
+    <h3>Profile &amp; Health Information</h3>
+    <ul>
+      <li>Name or display name (if provided)</li>
+      <li>Age</li>
+      <li>Gender</li>
+      <li>Height and weight</li>
+      <li>Activity level</li>
+      <li>Nutrition and goal preferences (e.g., macro profile, goal speed)</li>
+    </ul>
+
+    <h3>App Usage &amp; Log Data</h3>
+    <ul>
+      <li>Foods and meals you log (including custom items)</li>
+      <li>Saved foods and frequently used items</li>
+      <li>Dates and times of logs</li>
+      <li>Progress metrics such as weight history</li>
+    </ul>
+
+    <h3>Photos &amp; Camera</h3>
+    <ul>
+      <li>Progress photos you choose to upload</li>
+      <li>Barcode scans using the device camera to identify food items</li>
+    </ul>
+
+    <h3>Device &amp; Technical Information</h3>
+    <ul>
+      <li>Basic device information (e.g., device model, operating system version)</li>
+      <li>Anonymous technical data required for app functionality and security</li>
+    </ul>
+  </section>
+
+  <!-- 3. How We Use Your Information -->
+  <section>
+    <h2><span class="num">03</span> How We Use Your Information</h2>
+    <p>We use your information to:</p>
+    <ul>
+      <li>Create and maintain your HokieCals account</li>
+      <li>Calculate personalized calorie and macro targets</li>
+      <li>Store and display your food logs, saved foods, and progress history</li>
+      <li>Generate summaries and insights about your nutrition over time</li>
+      <li>Enable barcode scanning and photo uploads</li>
+      <li>Improve app reliability, performance, and user experience</li>
+    </ul>
+    <div class="highlight">We do <strong>not</strong> sell your personal data.</div>
+  </section>
+
+  <!-- 4. Legal Bases -->
+  <section>
+    <h2><span class="num">04</span> Legal Bases for Processing</h2>
+    <p>Depending on your location, we may rely on one or more of the following legal bases:</p>
+    <ul>
+      <li>Your consent</li>
+      <li>Performance of a contract (providing the App's core functionality)</li>
+      <li>Legitimate interests (e.g., improving the App, preventing abuse)</li>
+    </ul>
+  </section>
+
+  <!-- 5. Data Storage and Security -->
+  <section>
+    <h2><span class="num">05</span> Data Storage and Security</h2>
+    <p>HokieCals uses <strong>Supabase</strong> as a backend service to store account, profile, and logging data.</p>
+    <p>We take reasonable technical and organizational measures to protect your information, including:</p>
+    <ul>
+      <li>Secure authentication and session management through Supabase</li>
+      <li>Encrypted connections (HTTPS/TLS) between the App and backend services</li>
+    </ul>
+    <p>However, no method of transmission or storage is 100% secure, and we cannot guarantee absolute security.</p>
+  </section>
+
+  <!-- 6. Data Sharing -->
+  <section>
+    <h2><span class="num">06</span> Data Sharing</h2>
+    <p>We may share your data in the following limited circumstances:</p>
+    <ul>
+      <li><strong>Service Providers:</strong> With infrastructure providers (such as Supabase) that help us operate the App.</li>
+      <li><strong>Legal Requirements:</strong> If required to do so by law or in response to valid legal requests.</li>
+      <li><strong>Protection of Rights:</strong> When necessary to protect the rights, property, or safety of HokieCals, our users, or others.</li>
+    </ul>
+    <div class="highlight">We do <strong>not</strong> sell your personal information to third parties.</div>
+  </section>
+
+  <!-- 7. Retention -->
+  <section>
+    <h2><span class="num">07</span> Retention of Your Information</h2>
+    <p>We retain your data for as long as your account is active or as needed to provide the App's services. If you request account deletion, we will delete or anonymize your personal data within a reasonable time, subject to any legal obligations.</p>
+  </section>
+
+  <!-- 8. Your Rights -->
+  <section>
+    <h2><span class="num">08</span> Your Rights and Choices</h2>
+    <p>Depending on your jurisdiction, you may have rights such as:</p>
+    <ul>
+      <li>Accessing the personal data we hold about you</li>
+      <li>Correcting inaccurate or incomplete data</li>
+      <li>Requesting deletion of your data</li>
+      <li>Withdrawing consent where processing is based on consent</li>
+    </ul>
+    <p>To exercise these rights, please contact us using the email below.</p>
+  </section>
+
+  <!-- 9. Children's Privacy -->
+  <section>
+    <h2><span class="num">09</span> Children's Privacy</h2>
+    <p>HokieCals is not intended for children under the age of 13. If you believe that a child has provided us with personal information, please contact us so we can take appropriate action.</p>
+  </section>
+
+  <!-- 10. International Data Transfers -->
+  <section>
+    <h2><span class="num">10</span> International Data Transfers</h2>
+    <p>Your information may be processed and stored on servers located outside of your country of residence. By using the App, you consent to the transfer of your information to these locations, which may have different data protection laws than your country.</p>
+  </section>
+
+  <!-- 11. Changes -->
+  <section>
+    <h2><span class="num">11</span> Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this document. Your continued use of the App after any changes indicates your acceptance of the updated policy.</p>
+  </section>
+
+  <!-- 12. Contact -->
+  <section>
+    <h2><span class="num">12</span> Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or your data, please contact us:</p>
+    <div class="contact-card">
+      📧 <a href="mailto:hokiecals@gmail.com">hokiecals@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 HokieCals. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
